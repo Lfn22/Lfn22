@@ -1,11 +1,8 @@
 <div align="center">
 <img src="assets/foto-perfil-circular.png" width="140" alt="Lindomar Negreiros"/>
-# Lindomar Negreiros
- 
-### Engenheiro de Software Full-Stack · IA aplicada a negócios
- 
-*Construindo produtos de IA e tecnologia que funcionam para PMEs do interior do Nordeste.*
- 
+<h1>Lindomar Negreiros</h1>
+<h3>Engenheiro de Software Full-Stack · IA aplicada a negócios</h3>
+<p><em>Construindo produtos de IA e tecnologia que funcionam para PMEs do interior do Nordeste.</em></p>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lindomar-lopes-de-negreiros-filho-4540b8220/)
 [![Location](https://img.shields.io/badge/📍_São_Raimundo_Nonato,_PI-Atendimento_remoto_em_todo_o_Brasil-0D2150?style=for-the-badge)](https://github.com/Lfn22)
  
@@ -25,7 +22,7 @@
  
 | Projeto | Descrição | Stack |
 |---|---|---|
-| ⚖️ [Máquina XPREV](https://github.com/Lfn22/maquina-xprev) 🔒 | Plataforma de IA para advocacia previdenciária **em produção**: chat com CNIS, 130+ modelos de petição, jurisprudência com RAG, monitor do DOU. 90 endpoints, 8 workers. *(código privado — case no link)* | Python · FastAPI · Celery · pgvector · React |
+| Plataforma de IA para advocacia previdenciária **em produção**: chat com CNIS, 130+ modelos de petição, jurisprudência com RAG, monitor do DOU. 90 endpoints, 8 workers. *(código privado — case no link)* | Python · FastAPI · Celery · pgvector · React |
 | 🗺️ [CAPI — Marketplace de Turismo](https://github.com/Lfn22/turismo-capivara) | Marketplace multi-tenant de guias de turismo com reservas, pagamento PIX, mapas interativos e 100+ testes | TypeScript · Next.js · Fastify · Prisma |
 | 🎯 [Landing Mentores](https://github.com/Lfn22/-LandingPageMentores) | Plataforma white-label de landing pages — temas por cliente, admin, captação de leads. 3 mentorias em produção | PHP · Docker · Shell |
 | 📊 Dashboard de gestão *(privado — cliente)* | Dashboard interno com KPIs, lançamentos financeiros e painel de TV para escritório | Laravel 11 · Livewire 3 · Chart.js |
