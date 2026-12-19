@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/foto-perfil-circular.png" width="140" alt="Lindomar Negreiros"/>
 <h1>Lindomar Negreiros</h1>
-<h3>Engenheiro de Software Full-Stack · IA aplicada a negócios</h3>
+<h3>Engenheiro de Software Full-Stack · Pós-graduando em Eng. de Software aplicada a IA</h3>
 <p><em>Construindo produtos de IA e tecnologia que funcionam no interior do Nordeste.</em></p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lindomar-lopes-de-negreiros-filho-4540b8220/)
