@@ -13,7 +13,7 @@
 
 ## 🚀 Sobre mim
 
-- 🤖 Construo e opero plataformas de IA para advocacia previdenciária, em produção — chat com análise de CNIS, geração de petições e busca de jurisprudência real
+- 🤖 Construo e opero plataformas de IA 
 - 🏢 Desenvolvo **produtos web completos** para PMEs
 - 🌍 Base em **São Raimundo Nonato - PI** — atendo Petrolina, Juazeiro, Teresina e todo o Brasil (remoto)
 - 💡 Foco: IA aplicada, desenvolvimento web, automação e dashboards
